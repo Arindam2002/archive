@@ -19,7 +19,10 @@ Three things make it harder than it sounds:
 - **Not everyone on the team may edit everything.** Maya looks after the engineering department. She can't edit records in finance.
 - **Somebody will always ask who did it.** When a bank detail changes, "the system changed it" isn't an answer.
 
-I'll follow one small request through the whole post. An engineer has moved house, and Maya asks the agent to update the home address on that person's record, record 1042.
+> [!example] The one request we'll follow all the way through
+> An engineer has moved house. Maya asks the agent to **update the home address on record 1042**, that engineer's record.
+>
+> Every section below comes back to this request, so keep it in mind.
 
 Giving an agent tools is the easy part now. With the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) you wrap a few operations as tools, and any agent can call them. The hard question turns up the next morning, the first time a value looks wrong: **who did that?**
 
