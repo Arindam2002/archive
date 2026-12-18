@@ -2,7 +2,7 @@
 title: Study
 ---
 
-Interview prep topics, one page each: backend engineering, system design,
+Study notes, one page each: backend engineering, system design,
 data structures and algorithms, and LLM infrastructure. Every topic has an
 overview diagram, a flashcard deck at the end, and links to the topics it
 builds on, so the graph view shows how the material connects.
