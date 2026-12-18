@@ -30,7 +30,7 @@ That sounds like a question for an audit. It is a security question first. If yo
 
 This post is about one rule that keeps that question answerable. The agent is free in *how* it works. It is never free in *whose name* it works.
 
-> A quick heads-up before we start. This is part 1 of 2: the idea, without the plumbing. There's no code here, only pictures. Part 2, coming soon, goes through the build itself, with code, for anyone who wants to wire this up.
+> A quick heads-up before we start. This is part 1 of 2: the idea, without the plumbing. There's no code here, only pictures. [Part 2](blog/authorizing-ai-agents-part-2-wiring-it-up) goes through the build itself, with code, for anyone who wants to wire this up.
 
 ## The tempting shortcut: a master key
 
@@ -111,7 +111,7 @@ A few details here took me longer to get right than the picture suggests:
 - **Match people on an ID that never changes, not on e-mail.** E-mail addresses get reused and renamed. The login system gives every person a permanent ID. Look up that.
 - **Never create a user from a token.** A valid token from your company's login proves someone works there. It doesn't mean they should be using the agent. Access is something another person gives them, on purpose.
 - **Check again on every call.** Don't decide once at sign-in and remember it. If someone's access is removed at 10:02, their agent should stop at 10:02.
-- **Write one line per call.** Who, through which app, which record, what happened. Write it for refusals too, because the "no" answers are how you learn what the agent keeps trying. Part 2 will show what goes in that line, and what is kept out of it.
+- **Write one line per call.** Who, through which app, which record, what happened. Write it for refusals too, because the "no" answers are how you learn what the agent keeps trying. [Part 2](blog/authorizing-ai-agents-part-2-wiring-it-up) shows what goes in that line, and what is kept out of it.
 
 ## The agent on the night shift
 
@@ -150,7 +150,7 @@ It would be easy to oversell this, so here are the limits.
 
 - **It records who asked. It doesn't prove they looked.** Maya's name on a change means the agent was working for Maya. It doesn't mean Maya read every value before it was saved.
 - **It doesn't make the agent right.** Identity decides who may change a record. Whether the change is *correct* is a separate problem with its own checks, and a post of its own.
-- **It's more work up front.** Login systems and MCP clients don't agree on everything out of the box, and you end up building a small bridge between them. That bridge is what part 2 is about.
+- **It's more work up front.** Login systems and MCP clients don't agree on everything out of the box, and you end up building a small bridge between them. That bridge is what [part 2](blog/authorizing-ai-agents-part-2-wiring-it-up) is about.
 
 ## The whole thing in five lines
 
@@ -168,6 +168,7 @@ If I got something wrong here, if there's more that should be said, or if any pa
 
 ## Further reading
 
+- [Part 2: Wiring It Up](blog/authorizing-ai-agents-part-2-wiring-it-up). The build itself, with code: sign-in, the token checks, the swap, and what the backend verifies.
 - [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices). Token passthrough, the confused deputy problem, and why each server should only accept tokens issued for it.
 - [MCP authorization](https://modelcontextprotocol.io/specification/latest/basic/authorization). How MCP clients find the login system and get a token.
 - [Permissions and consent overview](https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview) (Microsoft identity platform). Delegated and application permissions, explained by one login system.
