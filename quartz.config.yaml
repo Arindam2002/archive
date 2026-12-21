@@ -228,6 +228,7 @@ plugins:
     enabled: true
     options:
       links:
+        Website: https://arindam2002.github.io/
         GitHub: https://github.com/Arindam2002
         LinkedIn: https://www.linkedin.com/in/upadhyay-arindam/
         X: https://x.com/ArindamUpadhya1

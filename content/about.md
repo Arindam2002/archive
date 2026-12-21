@@ -27,6 +27,7 @@ The site is built with [Quartz](https://quartz.jzhao.xyz/).
 
 ## Get in touch
 
+- Website: [arindam2002.github.io](https://arindam2002.github.io/)
 - GitHub: [Arindam2002](https://github.com/Arindam2002)
 - LinkedIn: [upadhyay-arindam](https://www.linkedin.com/in/upadhyay-arindam/)
 - X (Twitter): [@ArindamUpadhya1](https://x.com/ArindamUpadhya1)
