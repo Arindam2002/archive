@@ -10,7 +10,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: arindam2002.github.io/archive
+  baseUrl: arindamupadhyay.com/archive
   ignorePatterns:
     - private
     - templates
@@ -139,8 +139,8 @@ plugins:
     enabled: true
   - source: github:quartz-community/og-image
     enabled: true
-  # The site is a GitHub Pages project site under arindam2002.github.io, so
-  # a CNAME file must not be emitted (it would register a bogus custom domain).
+  # The custom domain is set on the arindam2002.github.io repo and covers this
+  # project site too, so a CNAME file must not be emitted here.
   - source: github:quartz-community/cname
     enabled: false
   # --- page types ---
@@ -228,11 +228,11 @@ plugins:
     enabled: true
     options:
       links:
-        Website: https://arindam2002.github.io/
+        Website: https://arindamupadhyay.com/
         GitHub: https://github.com/Arindam2002
         LinkedIn: https://www.linkedin.com/in/upadhyay-arindam/
         X: https://x.com/ArindamUpadhya1
-        RSS: https://arindam2002.github.io/archive/index.xml
+        RSS: https://arindamupadhyay.com/archive/index.xml
   - source: github:quartz-community/comments
     enabled: false
     options:

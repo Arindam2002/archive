@@ -1,6 +1,6 @@
 # archive
 
-Live site: **https://arindam2002.github.io/archive/**
+Live site: **https://arindamupadhyay.com/archive/**
 
 A personal knowledge base of interview prep material and the posts that grow
 out of it. It is a static site built with [Quartz](https://quartz.jzhao.xyz/)
